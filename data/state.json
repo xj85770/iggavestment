@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-17T19:31:10.959766-08:00",
+  "generated_at": "2026-12-17T22:13:47.690987-08:00",
   "next_refresh_at": "2026-12-18T05:00:00-08:00",
   "stale": false,
   "stale_feeds": [],
@@ -516,7 +516,7 @@
     "triggered": false,
     "warnings": [],
     "status": "data_collecting",
-    "weeks_collected": 838,
+    "weeks_collected": 839,
     "weeks_needed": 30,
     "max_drawdown_pct": 0.0,
     "rolling_hit_rate": null,
