@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "generated_at": "2026-12-18T09:58:18.280559-08:00",
-  "next_refresh_at": "2026-12-18T17:00:00-08:00",
+  "generated_at": "2026-12-18T19:27:16.155971-08:00",
+  "next_refresh_at": "2026-12-19T05:00:00-08:00",
   "stale": false,
   "stale_feeds": [],
   "degraded": false,
@@ -516,7 +516,7 @@
     "triggered": false,
     "warnings": [],
     "status": "data_collecting",
-    "weeks_collected": 841,
+    "weeks_collected": 842,
     "weeks_needed": 30,
     "max_drawdown_pct": 0.0,
     "rolling_hit_rate": null,
@@ -529,7 +529,7 @@
     "vs_equal_weight_pct": null,
     "tilt_alpha_ytd_pct": null,
     "validation_status": "live",
-    "weeks_collected": 420
+    "weeks_collected": 421
   },
   "meta": {
     "refresh_cost_usd": null,
